@@ -16,6 +16,8 @@
 # Add a feed source
 #echo 'src-git helloworld https://github.com/fw876/helloworld' >>feeds.conf.default
 #echo 'src-git passwall https://github.com/xiaorouji/openwrt-passwall' >>feeds.conf.default
+# HomeProxy and sing-box are updated together in kenzok8/small.
+grep -q '^src-git small https://github.com/kenzok8/small$' feeds.conf.default || echo 'src-git small https://github.com/kenzok8/small' >> feeds.conf.default
 
 # echo "==> 使用 kenzok8 的 luci-app-adguardhome"
 #git clone --depth 1 https://github.com/kenzok8/openwrt-packages tmp-kenzo
